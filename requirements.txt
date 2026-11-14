@@ -1,0 +1,17 @@
+# =============================================================================
+# Monophonic Guitar AMT to Tablature (CINF200) - Dependencies
+# Nota para GPU NVIDIA RTX 4060 (CUDA 12.x):
+#   .venv\Scripts\pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu126
+#   .venv\Scripts\pip install -r requirements.txt
+# =============================================================================
+
+numpy>=2.1.0
+scipy>=1.14.0
+pandas>=2.2.3
+librosa>=0.10.2.post1
+soundfile>=0.12.1
+scikit-learn>=1.5.2
+matplotlib>=3.9.2
+seaborn>=0.13.2
+tqdm>=4.66.0
+tabulate>=0.9.0

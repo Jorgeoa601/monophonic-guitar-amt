@@ -1,0 +1,64 @@
+# =============================================================================
+# DATASET Y TENSORES PROCESADOS (CRÍTICO: JAMÁS SUBIR A GITHUB)
+# =============================================================================
+data/
+*.wav
+*.jams
+*.npy
+*.npz
+
+# =============================================================================
+# ENTORNO VIRTUAL Y PYTHON
+# =============================================================================
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# =============================================================================
+# CHECKPOINTS PESADOS DE PYTORCH (MANTENER CARPETA models/ CON .gitkeep)
+# =============================================================================
+models/*.pt
+models/*.pth
+models/*.ckpt
+models/*.onnx
+!models/.gitkeep
+
+# =============================================================================
+# RESULTADOS (SÍ PERMITIR TABLAS Y GRÁFICOS LIVIANOS PARA LA TESIS)
+# =============================================================================
+!results/
+!results/**
+
+# =============================================================================
+# VARIABLES DE ENTORNO, IDE Y SISTEMA OPERATIVO
+# =============================================================================
+.env
+.env.*
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+.pytest_cache/
+.ipynb_checkpoints/
