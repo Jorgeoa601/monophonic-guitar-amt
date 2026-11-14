@@ -43,7 +43,9 @@ monophonic-guitar-amt/
 ├── src/
 │   ├── __init__.py
 │   ├── config.py          # Rutas, constantes musicales, parámetros CQT y split
-│   └── preprocessing.py   # Módulo 1 (OE1): CQT (192x9) y alineación JAMS
+│   ├── preprocessing.py   # Módulo 1 (OE1): CQT (192x9) y alineación JAMS
+│   ├── metrics.py         # Métricas compartidas (Pitch, Tablatura, Desambiguación)
+│   └── baseline.py        # Módulo 3 (OE3): pYIN + Lowest-Fret Rule
 ├── .gitignore
 ├── requirements.txt
 └── README.md
@@ -55,7 +57,7 @@ monophonic-guitar-amt/
 
 - [x] **Fase 1:** Estructura del proyecto, `.gitignore`, `requirements.txt` y `src/config.py`.
 - [x] **Fase 2 (OE1):** Preprocesamiento CQT (`22050 Hz`, `192 bins`, `hop_length=512`, ventanas `192×9`), alineación trama a trama con anotaciones `.jams` de las 180 pistas `_solo`, exportación de `results/dataset_summary.csv` y gráfico `results/cqt_vs_tablature_sample.png`.
-- [ ] **Fase 3 (OE3):** Implementación y evaluación del Baseline Heurístico (`pYIN` + *Lowest-Fret Rule*).
+- [x] **Fase 3 (OE3):** Implementación y evaluación del Baseline Heurístico (`pYIN` + *Lowest-Fret Rule*) sobre el guitarrista de prueba `05` (`Pitch F1: 80.18%`, `Tab F1: 17.57%`, `String Disambiguation: 21.91%`).
 - [ ] **Fase 4 (OE2):** Arquitectura `MonophonicTabCNN` y entrenamiento en GPU (PyTorch + CUDA).
 - [ ] **Fase 5 (OE4):** Evaluación comparativa final y generación de gráficos 300 DPI para la tesis.
 
