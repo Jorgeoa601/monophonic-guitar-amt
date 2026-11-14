@@ -1,0 +1,2 @@
+Model,Pitch_Precision_%,Pitch_Recall_%,Pitch_F1_%,Tab_Precision_%,Tab_Recall_%,Tab_F1_%,String_Disambiguation_Acc_%,Voicing_Acc_%,Overall_Frame_Acc_%
+MonophonicTabCNN (Propuesto - CQT 192x9),83.14,93.91,88.2,71.85,81.16,76.22,86.42,88.25,77.59
