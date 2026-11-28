@@ -1,0 +1,7 @@
+Cuerda,Tramas Activas (Test),Baseline String Disamb. (%),CNN String Disamb. (%),Delta Disamb. (pp),Baseline Tab Recall (%),CNN Tab Recall (%),Delta Tab Recall (pp)
+Cuerda 1 (E4),4660,100.0,90.95,-9.05,88.0,82.19,-5.82
+Cuerda 2 (B3),8216,4.22,87.68,83.46,3.82,82.21,78.38
+Cuerda 3 (G3),8051,0.62,93.67,93.05,0.57,89.77,89.19
+Cuerda 4 (D3),3579,12.37,72.53,60.16,11.2,68.09,56.89
+Cuerda 5 (A2),1103,20.28,54.16,33.88,18.5,51.95,33.45
+Cuerda 6 (E2),113,29.41,50.46,21.05,26.55,48.67,22.12

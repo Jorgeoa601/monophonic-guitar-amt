@@ -1,0 +1,6 @@
+Estilo Musical,Pistas (Test),Baseline Pitch F1 (%),CNN Pitch F1 (%),Baseline Tab F1 (%),CNN Tab F1 (%),Baseline String Disamb. (%),CNN String Disamb. (%)
+Bossa Nova (BN),6,77.6,86.2,10.74,71.68,13.56,83.09
+Funk,6,82.43,89.03,19.37,77.25,22.67,86.76
+Jazz,6,74.53,84.76,16.16,70.5,21.57,83.33
+Rock,6,81.84,90.52,16.26,82.67,19.45,91.16
+Singer-Songwriter (SS),6,80.45,88.02,21.45,75.69,27.13,85.98
